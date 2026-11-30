@@ -7,9 +7,6 @@
 
 ### 📌 Pinned Group Project — Quản lý phòng mạch tư (Phòng mạch Nhịp Sống)
 
-> 🏥 **Hệ thống Quản lý phòng mạch tư** — Đề tài môn *Công nghệ phần mềm* (GVHD: Ths. Dương Hữu Thành) tại **Trường Đại học Mở TP.HCM**[cite: 2, 3].  
-> Tin học hóa quy trình tiếp nhận bệnh nhân (tích hợp eSMS API), khám bệnh & kê đơn thuốc, thanh toán hóa đơn, quản lý danh mục thuốc/tài khoản/quy định và báo cáo thống kê theo tháng[cite: 9, 30, 39].
-
 * **Tech Stack:** `Python` · `Flask` · `Flask-SQLAlchemy` · `MySQL` · `HTML/CSS/JS` · `UML`[cite: 17, 39]
 * **Team:** Trương Bình Minh · **Đoàn Vũ Thiên Lộc (2451010028)** · La Vĩ Lộc[cite: 2]
 * **My Key Responsibilities:**
