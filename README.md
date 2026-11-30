@@ -7,12 +7,12 @@
 
 ### 📌 Pinned Group Project — Quản lý phòng mạch tư (Phòng mạch Nhịp Sống)
 
-* **Tech Stack:** `Python` · `Flask` · `Flask-SQLAlchemy` · `MySQL` · `HTML/CSS/JS` · `UML`[cite: 17, 39]
-* **Team:** Trương Bình Minh · **Đoàn Vũ Thiên Lộc (2451010028)** · La Vĩ Lộc[cite: 2]
-* **My Key Responsibilities:**
-  * **Phát triển chức năng Bác sĩ:** Luồng lập phiếu khám, lưu nháp, tra cứu tồn kho thuốc, kê đơn và xem lịch sử khám bệnh nhân[cite: 3, 28, 36, 39].
-  * **Phát triển chức năng Bệnh nhân & Y tá (cùng nhóm):** Tiếp nhận/lập danh sách khám theo ngày, kiểm soát giới hạn lượt khám, đăng ký khám trực tuyến[cite: 3, 34, 37, 39].
-  * **Phân tích & Thiết kế hệ thống (cùng nhóm):** Xây dựng Use Case & đặc tả, Class Diagram, Sequence Diagram, lược đồ CSDL quan hệ (3NF), thiết kế giao diện & xử lý, và viết báo cáo[cite: 3, 17, 19, 24, 25].
+- **Tech Stack:** `Python` · `Flask` · `Flask-SQLAlchemy` · `MySQL` · `HTML/CSS/JS` · `UML`
+- **Team:** Trương Bình Minh · **Đoàn Vũ Thiên Lộc (2451010028)** · La Vĩ Lộc
+- **My Key Responsibilities:**
+  - **Phát triển chức năng Bác sĩ:** Luồng lập phiếu khám, lưu nháp, tra cứu tồn kho thuốc, kê đơn và xem lịch sử khám bệnh nhân.
+  - **Phát triển chức năng Bệnh nhân & Y tá (cùng nhóm):** Tiếp nhận/lập danh sách khám theo ngày, kiểm soát giới hạn lượt khám, đăng ký khám trực tuyến.
+  - **Phân tích & Thiết kế hệ thống (cùng nhóm):** Xây dựng Use Case & đặc tả, Class Diagram, Sequence Diagram, lược đồ CSDL quan hệ (3NF), thiết kế giao diện & xử lý, và viết báo cáo.
 
 ---
 
@@ -43,7 +43,7 @@
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| 🏥 **Quản lý phòng mạch tư** | Hệ thống quản lý phòng mạch tư (phân hệ Bác sĩ, Y tá, Bệnh nhân, Thu ngân, Quản trị)[cite: 9, 33, 39]. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) | *Group Project (OU)* |
+| 🏥 **Quản lý phòng mạch tư** | Hệ thống quản lý phòng mạch tư (phân hệ Bác sĩ, Y tá, Bệnh nhân, Thu ngân, Quản trị). | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) | [Repo](https://github.com/Loc1708/Medical_App) |
 | 🛒 **Sale-App** | Ứng dụng quản lý bán hàng hỗ trợ tối ưu hóa quy trình kinh doanh. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | [Repo](https://github.com/Loc1708/Sale-App) |
 | 📊 **Bank Marketing Analysis** | Phân tích tập dữ liệu và xây dựng mô hình dự đoán hiệu quả chiến dịch marketing ngân hàng. | ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | [Repo](https://github.com/Loc1708/BANK_MARKETING) |
 
