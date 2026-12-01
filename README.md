@@ -8,7 +8,7 @@
 ### 📌 Pinned Group Project — Quản lý phòng mạch tư (Phòng mạch Nhịp Sống)
 
 - **Tech Stack:** `Python` · `Flask` · `Flask-SQLAlchemy` · `MySQL` · `HTML/CSS/JS` · `UML`
-- **Team:** Trương Bình Minh · **Đoàn Vũ Thiên Lộc** · La Vĩ Lộc
+- **Team:** Trương Bình Minh · Đoàn Vũ Thiên Lộc · La Vĩ Lộc
 - **My Key Responsibilities:**
   - **Phát triển chức năng Bác sĩ:** Luồng lập phiếu khám, lưu nháp, tra cứu tồn kho thuốc, kê đơn và xem lịch sử khám bệnh nhân.
   - **Phát triển chức năng Bệnh nhân & Y tá (cùng nhóm):** Tiếp nhận/lập danh sách khám theo ngày, kiểm soát giới hạn lượt khám, đăng ký khám trực tuyến.
